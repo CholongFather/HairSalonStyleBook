@@ -4,18 +4,6 @@
     "naverPayEnabled": {
       "booleanValue": false
     },
-    "accountHolder": {
-      "stringValue": "정*경"
-    },
-    "kakaoPayUrl": {
-      "stringValue": ""
-    },
-    "snsKakaoEnabled": {
-      "booleanValue": false
-    },
-    "naverPayUrl": {
-      "stringValue": ""
-    },
     "wifiName24G": {
       "stringValue": "U+NetAFC8"
     },
@@ -25,37 +13,49 @@
     "naverPlaceId": {
       "stringValue": "1883331965"
     },
-    "wifiPassword": {
-      "stringValue": "DE01K7#0E5"
-    },
-    "wifiName5G": {
-      "stringValue": "U+NetAFC8_5G"
-    },
     "naverSearchKeyword": {
       "stringValue": "산척동 미용실"
     },
-    "kakaoChannelUrl": {
-      "stringValue": ""
+    "calendarEnabled": {
+      "booleanValue": true
     },
     "instagramUrl": {
       "stringValue": "https://www.instagram.com/a.k89979"
     },
-    "kakaoPayEnabled": {
-      "booleanValue": false
+    "wifiPassword": {
+      "stringValue": "DE01K7#0E5"
+    },
+    "kakaoPayUrl": {
+      "stringValue": ""
     },
     "bankName": {
       "stringValue": "우리은행"
+    },
+    "naverPayUrl": {
+      "stringValue": ""
+    },
+    "snsKakaoEnabled": {
+      "booleanValue": false
+    },
+    "kakaoChannelUrl": {
+      "stringValue": ""
+    },
+    "accountHolder": {
+      "stringValue": "정*경"
+    },
+    "kakaoPayEnabled": {
+      "booleanValue": false
+    },
+    "wifiName5G": {
+      "stringValue": "U+NetAFC8_5G"
+    },
+    "snsInstagramEnabled": {
+      "booleanValue": true
     },
     "snsNaverReviewEnabled": {
       "booleanValue": true
     },
     "snsNaverPlaceEnabled": {
-      "booleanValue": true
-    },
-    "calendarEnabled": {
-      "booleanValue": true
-    },
-    "snsInstagramEnabled": {
       "booleanValue": true
     }
   },
