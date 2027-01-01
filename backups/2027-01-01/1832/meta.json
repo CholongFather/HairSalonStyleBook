@@ -1,0 +1,4 @@
+{
+  "timestamp": "2027-01-01T18:32:31Z",
+  "collections": ["styles", "auditLogs", "loginAttempts", "config_shop", "config_blockedDevices"]
+}
